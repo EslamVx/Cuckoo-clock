@@ -1,0 +1,9 @@
+{
+  "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+  "cmake.generator": "Ninja",
+  "cmake.buildDirectory": "${workspaceFolder}/build-audio-debug",
+  "cmake.configureSettings": {
+    "SFML_DIR": "C:/msys64/mingw64/lib/cmake/SFML",
+    "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
+  }
+}
